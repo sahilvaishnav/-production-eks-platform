@@ -1,0 +1,26 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+
+# Kubernetes
+kubeconfig
+*.kubeconfig
+
+# Secrets
+.env
+*.key
+*.pem
+secrets.yaml
+
+# AWS credentials
+.aws/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
